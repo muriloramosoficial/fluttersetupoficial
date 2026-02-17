@@ -73,9 +73,8 @@ The automated build process performs:
 
 If this tool has helped you save time and set up your Flutter environment faster, consider supporting its continued development! Your donations help maintain the servers and keep the project independent.
 
-- **PayPal**: [Donate via PayPal](https://www.paypal.com/donate?hosted_button_id=YOUR_ID_HERE)
-- **Crypto (BTC)**: `YOUR_BTC_ADDRESS_HERE`
-- **Buy Me a Coffee**: [buymeacoffee.com/yourhandle](https://www.buymeacoffee.com/yourhandle)
+- **Bitcoin (BTC)**: `1K71QoGs7mN5TEof32dGzmsVjJF97oVr7G`
+- **Buy Me a Coffee**: [buymeacoffee.com/muriloramosoficial](https://buymeacoffee.com/muriloramosoficial)
 
 ---
 
