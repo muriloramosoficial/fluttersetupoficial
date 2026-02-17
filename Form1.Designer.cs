@@ -90,7 +90,7 @@
             // 
             // picLogo
             // 
-            this.picLogo.Location = new System.Drawing.Point(40, 55);
+            this.picLogo.Location = new System.Drawing.Point(40, 20);
             this.picLogo.Name = "picLogo";
             this.picLogo.Size = new System.Drawing.Size(250, 70);
             this.picLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -101,7 +101,7 @@
             // 
             this.lblDisclaimer.Font = new System.Drawing.Font("Segoe UI", 6.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.lblDisclaimer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.lblDisclaimer.Location = new System.Drawing.Point(40, 130);
+            this.lblDisclaimer.Location = new System.Drawing.Point(40, 105);
             this.lblDisclaimer.Name = "lblDisclaimer";
             this.lblDisclaimer.Size = new System.Drawing.Size(500, 15);
             this.lblDisclaimer.TabIndex = 7;
