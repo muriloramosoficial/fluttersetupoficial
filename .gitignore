@@ -1,0 +1,16 @@
+# .gitignore for .NET
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Build scripts generated objects
+flutter_icon.ico
+build_log*.txt
+publish_test_log.txt
+flutter_logo_official.png

@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+
+
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>flutter_icon.ico</ApplicationIcon>
+    
+    <!-- Metadata for Reputation -->
+    <Title>Flutter Setup</Title>
+    <Company>FlutterSetup Community</Company>
+    <Authors>MuriloRP</Authors>
+    <Product>Flutter Setup</Product>
+    <Description>Clean and fast Flutter SDK Installer for official distribution.</Description>
+    <Copyright>Copyright © 2024 FlutterSetup Community. All rights reserved.</Copyright>
+    <Trademark>Flutter is a trademark of Google LLC.</Trademark>
+    <NeutralLanguage>en-US</NeutralLanguage>
+    <FileVersion>1.0.0.1</FileVersion>
+    <AssemblyVersion>1.0.0.1</AssemblyVersion>
+    <Version>1.0.1</Version>
+    <PackageId>com.murilo.fluttersetup</PackageId>
+
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3800.47" />
+    <PackageReference Include="Microsoft.Win32.Registry" Version="5.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="flutter_logo_lockup.png">
+      <LogicalName>flutter_logo_lockup.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="flutter_logo.png">
+      <LogicalName>flutter_logo.png</LogicalName>
+    </EmbeddedResource>
+    <None Include="flutter_icon.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
