@@ -1,4 +1,6 @@
-# Flutter Setup - The Ultimate Automated Installer for Windows 🚀
+# Flutter Setup. The Ultimate Automated Installer for Windows 🚀
+
+<img width="1036" height="977" alt="fluttersetup" src="https://github.com/user-attachments/assets/3c5ce87d-237f-4d4a-b135-b744ac51a8ae" />
 
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
 [![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
