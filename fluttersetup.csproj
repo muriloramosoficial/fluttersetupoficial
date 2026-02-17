@@ -11,10 +11,21 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>flutter_icon.ico</ApplicationIcon>
     <!-- Metadata for Reputation -->
-    <Version>1.1.0</Version>
+    <AssemblyTitle>Flutter Setup - Community Edition</AssemblyTitle>
+    <Description>Premium Flutter SDK Installer with official branding.</Description>
+    <Company>FlutterSetup Community Org</Company>
+    <Product>Flutter Setup</Product>
+    <Copyright>Copyright © 2024 FlutterSetup Community. All rights reserved.</Copyright>
+    <Trademark>Flutter is a trademark of Google LLC.</Trademark>
+    <Authors>Murilo Ramos (FlutterSetup Community)</Authors>
+    <Version>1.1.2</Version>
+    <FileVersion>1.1.2.0</FileVersion>
+    <AssemblyVersion>1.1.2.0</AssemblyVersion>
+    <NeutralLanguage>en-US</NeutralLanguage>
+    <PackageId>com.muriloramos.fluttersetup</PackageId>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
-    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
 
   </PropertyGroup>
 

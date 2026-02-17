@@ -39,7 +39,7 @@
             this.btnInstall.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnInstall.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
             this.btnInstall.ForeColor = System.Drawing.Color.White;
-            this.btnInstall.Location = new System.Drawing.Point(40, 470);
+            this.btnInstall.Location = new System.Drawing.Point(40, 580);
             this.btnInstall.Name = "btnInstall";
             this.btnInstall.Size = new System.Drawing.Size(500, 60);
             this.btnInstall.TabIndex = 0;
@@ -65,7 +65,7 @@
             this.txtLogs.Location = new System.Drawing.Point(40, 190);
             this.txtLogs.Name = "txtLogs";
             this.txtLogs.ReadOnly = true;
-            this.txtLogs.Size = new System.Drawing.Size(500, 260);
+            this.txtLogs.Size = new System.Drawing.Size(500, 360);
             this.txtLogs.TabIndex = 2;
             this.txtLogs.Text = "";
             // 
@@ -99,11 +99,11 @@
             // 
             // lblDisclaimer
             // 
-            this.lblDisclaimer.Font = new System.Drawing.Font("Segoe UI", 6.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.lblDisclaimer.Font = new System.Drawing.Font("Segoe UI", 6.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.lblDisclaimer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.lblDisclaimer.Location = new System.Drawing.Point(40, 105);
+            this.lblDisclaimer.Location = new System.Drawing.Point(40, 132);
             this.lblDisclaimer.Name = "lblDisclaimer";
-            this.lblDisclaimer.Size = new System.Drawing.Size(500, 15);
+            this.lblDisclaimer.Size = new System.Drawing.Size(520, 15);
             this.lblDisclaimer.TabIndex = 7;
             this.lblDisclaimer.Text = "This installer is an independent community tool and is not directly affiliated wi" +
     "th the official Flutter company (Google LLC).";
@@ -113,7 +113,7 @@
             // 
             this.lblFooter.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.lblFooter.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.lblFooter.Location = new System.Drawing.Point(40, 545);
+            this.lblFooter.Location = new System.Drawing.Point(40, 665);
             this.lblFooter.Name = "lblFooter";
             this.lblFooter.Size = new System.Drawing.Size(500, 20);
             this.lblFooter.TabIndex = 8;
@@ -128,7 +128,7 @@
             this.pnlSidebar.Dock = System.Windows.Forms.DockStyle.Right;
             this.pnlSidebar.Location = new System.Drawing.Point(580, 0);
             this.pnlSidebar.Name = "pnlSidebar";
-            this.pnlSidebar.Size = new System.Drawing.Size(320, 560);
+            this.pnlSidebar.Size = new System.Drawing.Size(320, 700);
             this.pnlSidebar.TabIndex = 6;
             // 
             // webViewAds
@@ -138,7 +138,7 @@
             this.webViewAds.DefaultBackgroundColor = System.Drawing.Color.White;
             this.webViewAds.Location = new System.Drawing.Point(15, 50);
             this.webViewAds.Name = "webViewAds";
-            this.webViewAds.Size = new System.Drawing.Size(290, 495);
+            this.webViewAds.Size = new System.Drawing.Size(290, 615);
             this.webViewAds.TabIndex = 0;
             this.webViewAds.ZoomFactor = 1D;
             // 
@@ -158,7 +158,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(900, 580);
+            this.ClientSize = new System.Drawing.Size(900, 700);
             this.Controls.Add(this.picLogo);
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.lblStatus);
