@@ -78,29 +78,24 @@ namespace fluttersetup
                     <html>
                     <body style='background-color: #f5f7f9; margin: 0; display: flex; align-items: center; justify-content: center; height: 100vh; overflow: hidden;'>
                         <div id='ad-container' style='width: 300px; height: 600px; position: relative;'>
-                            <!-- Transparent overlay to catch initial clicks if the iframe doesn't -->
-                            <div id='click-overlay' style='position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 100000; cursor: pointer;'></div>
-                            
                             <iframe id='ad-frame' data-aa='2427753' src='https://ad.a-ads.com/2427753/?size=300x600'
                                     style='border:0; padding:0; width:300px; height:600px; overflow:hidden; display: block;'></iframe>
                         </div>
                         
                         <script>
-                            const overlay = document.getElementById('click-overlay');
-                            const container = document.getElementById('ad-container');
-
-                            // Click on overlay triggers unlock and hides itself to allow ad interaction
-                            overlay.onclick = function() {{
-                                window.chrome.webview.postMessage(""ad_clicked"");
-                                overlay.style.display = 'none';
-                            }};
-
                             // Focus tracking: if the window loses focus to an iframe, it's a click
                             window.onblur = function() {{
                                 if (document.activeElement.tagName === 'IFRAME') {{
                                     window.chrome.webview.postMessage(""ad_clicked"");
                                 }}
                             }};
+
+                            // Periodic check as backup
+                            setInterval(function() {{
+                                if (document.activeElement.tagName === 'IFRAME') {{
+                                    window.chrome.webview.postMessage(""ad_clicked"");
+                                }}
+                            }}, 1000);
                         </script>
                     </body>
                     </html>";
