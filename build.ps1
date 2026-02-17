@@ -2,14 +2,13 @@
 Write-Host "Creating branding icon..." -ForegroundColor Cyan
 powershell -ExecutionPolicy Bypass -File create_icon.ps1
 
-Write-Host "Cleaning previous builds..." -ForegroundColor Cyan
-dotnet clean
-
-Write-Host "Cleaning previous builds..." -ForegroundColor Cyan
-dotnet clean -c Release
+Write-Host "Cleaning previous builds (Deep Clean)..." -ForegroundColor Cyan
+if (Test-Path "bin") { Remove-Item -Path "bin" -Recurse -Force }
+if (Test-Path "obj") { Remove-Item -Path "obj" -Recurse -Force }
+if (Test-Path "Publish") { Remove-Item -Path "Publish" -Recurse -Force }
 
 Write-Host "Publishing Flutter Setup to ./Publish folder..." -ForegroundColor Cyan
-dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:AssemblyVersion=1.1.0.0 -p:FileVersion=1.1.0.0 -p:Version=1.1.0 -p:Authors="Murilo Ramos" -p:Company="FlutterSetup Community Org" -p:Product="Flutter Setup" -p:Description="Premium Flutter SDK Installer" -p:Copyright="Copyright © 2024 FlutterSetup Community" --output ./Publish
+dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true --output ./Publish
 
 if ($?) {
     Write-Host "Unblocking executable..." -ForegroundColor Cyan
