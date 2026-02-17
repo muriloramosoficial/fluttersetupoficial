@@ -7,6 +7,9 @@
 
 A high-performance, single-file installer for the Flutter SDK and Android command-line tools, featuring a modern "React-style" aesthetic and official branding.
 
+> [!IMPORTANT]
+> **Community Tool**: This installer is an independent community project and is **not** directly affiliated with, sponsored by, or endorsed by Google LLC or the official Flutter team. It is a tool created by the community, for the community.
+
 ---
 
 ## ✨ Features
@@ -63,6 +66,16 @@ The automated build process performs:
 1. **Dynamic Icon Generation**: Converts official logo PNGs into professional Windows ICO files.
 2. **Workspace Cleanup**: Removes old build artifacts and caches.
 3. **Optimized Compilation**: Triggers `dotnet publish` with native library injection and single-file bundling.
+
+---
+
+## 💖 Support the Project
+
+If this tool has helped you save time and set up your Flutter environment faster, consider supporting its continued development! Your donations help maintain the servers and keep the project independent.
+
+- **PayPal**: [Donate via PayPal](https://www.paypal.com/donate?hosted_button_id=YOUR_ID_HERE)
+- **Crypto (BTC)**: `YOUR_BTC_ADDRESS_HERE`
+- **Buy Me a Coffee**: [buymeacoffee.com/yourhandle](https://www.buymeacoffee.com/yourhandle)
 
 ---
 
