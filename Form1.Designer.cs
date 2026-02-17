@@ -113,7 +113,7 @@
             // 
             this.lblFooter.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.lblFooter.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.lblFooter.Location = new System.Drawing.Point(40, 665);
+            this.lblFooter.Location = new System.Drawing.Point(40, 650);
             this.lblFooter.Name = "lblFooter";
             this.lblFooter.Size = new System.Drawing.Size(500, 20);
             this.lblFooter.TabIndex = 8;

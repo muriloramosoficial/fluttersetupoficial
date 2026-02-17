@@ -1,6 +1,7 @@
 # 🚀 Flutter Setup - Premium SDK Installer
 
 [![Framework](https://img.shields.io/badge/Framework-.NET%208%20WinForms-blueviolet)](https://dotnet.microsoft.com/download/dotnet/8.0)
+[![Version](https://img.shields.io/badge/Version-1.1.2-blue)](https://github.com/muriloramosoficial/fluttersetup/releases)
 [![UI Style](https://img.shields.io/badge/UI%20Style-React%20SaaS-00d8ff)](https://react.dev)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
