@@ -24,6 +24,8 @@
             this.pnlSidebar = new System.Windows.Forms.Panel();
             this.webViewAds = new Microsoft.Web.WebView2.WinForms.WebView2();
             this.lblSponsor = new System.Windows.Forms.Label();
+            this.lblDisclaimer = new System.Windows.Forms.Label();
+            this.lblFooter = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.picLogo)).BeginInit();
             this.pnlSidebar.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.webViewAds)).BeginInit();
@@ -88,12 +90,35 @@
             // 
             // picLogo
             // 
-            this.picLogo.Location = new System.Drawing.Point(40, 40);
+            this.picLogo.Location = new System.Drawing.Point(40, 55);
             this.picLogo.Name = "picLogo";
             this.picLogo.Size = new System.Drawing.Size(250, 70);
             this.picLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picLogo.TabIndex = 5;
             this.picLogo.TabStop = false;
+            // 
+            // lblDisclaimer
+            // 
+            this.lblDisclaimer.Font = new System.Drawing.Font("Segoe UI", 7F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.lblDisclaimer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.lblDisclaimer.Location = new System.Drawing.Point(40, 10);
+            this.lblDisclaimer.Name = "lblDisclaimer";
+            this.lblDisclaimer.Size = new System.Drawing.Size(500, 35);
+            this.lblDisclaimer.TabIndex = 7;
+            this.lblDisclaimer.Text = "This installer is an independent community tool and is not directly affiliated wi" +
+    "th the official Flutter company (Google LLC).";
+            this.lblDisclaimer.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblFooter
+            // 
+            this.lblFooter.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.lblFooter.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.lblFooter.Location = new System.Drawing.Point(40, 545);
+            this.lblFooter.Name = "lblFooter";
+            this.lblFooter.Size = new System.Drawing.Size(500, 20);
+            this.lblFooter.TabIndex = 8;
+            this.lblFooter.Text = "Copyright FlutterSetup (fluttersetup.com)";
+            this.lblFooter.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // pnlSidebar
             // 
@@ -141,6 +166,8 @@
             this.Controls.Add(this.progressBar);
             this.Controls.Add(this.btnInstall);
             this.Controls.Add(this.pnlSidebar);
+            this.Controls.Add(this.lblDisclaimer);
+            this.Controls.Add(this.lblFooter);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.Name = "Form1";
@@ -164,5 +191,7 @@
         private System.Windows.Forms.Panel pnlSidebar;
         private Microsoft.Web.WebView2.WinForms.WebView2 webViewAds;
         private System.Windows.Forms.Label lblSponsor;
+        private System.Windows.Forms.Label lblDisclaimer;
+        private System.Windows.Forms.Label lblFooter;
     }
 }
