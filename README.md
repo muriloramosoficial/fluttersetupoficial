@@ -14,7 +14,7 @@ Say goodbye to manual PATH configurations and "Flutter Doctor" headaches.
 
 ## 📥 Download
 
-[![Downloads](https://img.shields.io/github/downloads/muriloramosoficial/fluttersetupoficial/v1.1.2/fluttersetup.zip?style=for-the-badge&label=Downloads&color=success)](https://github.com/muriloramosoficial/fluttersetupoficial/releases/download/v1.1.2/fluttersetup.zip)
+[![Downloads](https://img.shields.io/github/downloads/muriloramosoficial/fluttersetupoficial/v1.1.2/total?style=for-the-badge&label=Downloads&color=success&cacheSeconds=300)](https://github.com/muriloramosoficial/fluttersetupoficial/releases/tag/v1.1.2)
 
 **[Download Latest Flutter Setup (v1.1.2) - ZIP](https://github.com/muriloramosoficial/fluttersetupoficial/releases/download/v1.1.2/fluttersetup.zip)**
 
