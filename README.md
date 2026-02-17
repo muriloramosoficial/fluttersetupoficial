@@ -14,6 +14,8 @@ Say goodbye to manual PATH configurations and "Flutter Doctor" headaches.
 
 ## 📥 Download
 
+[![Downloads](https://img.shields.io/github/downloads/muriloramosoficial/fluttersetupoficial/v1.1.2/fluttersetup.zip?style=for-the-badge&label=Downloads&color=success)](https://github.com/muriloramosoficial/fluttersetupoficial/releases/download/v1.1.2/fluttersetup.zip)
+
 **[Download Latest Flutter Setup (v1.1.2) - ZIP](https://github.com/muriloramosoficial/fluttersetupoficial/releases/download/v1.1.2/fluttersetup.zip)**
 
 *Simply download, extract, run `fluttersetup.exe` as Administrator, and let the tool do the rest!*
