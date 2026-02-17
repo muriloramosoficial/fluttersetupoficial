@@ -1,90 +1,60 @@
-# 🚀 Flutter Setup - Premium SDK Installer
+# Flutter Setup - The Ultimate Automated Installer for Windows 🚀
 
-[![Framework](https://img.shields.io/badge/Framework-.NET%208%20WinForms-blueviolet)](https://dotnet.microsoft.com/download/dotnet/8.0)
-[![Version](https://img.shields.io/badge/Version-1.1.2-blue)](https://github.com/muriloramosoficial/fluttersetup/releases)
-[![UI Style](https://img.shields.io/badge/UI%20Style-React%20SaaS-00d8ff)](https://react.dev)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
+[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-A high-performance, single-file installer for the Flutter SDK and Android command-line tools, featuring a modern "React-style" aesthetic and official branding.
+**Flutter Setup** is the easiest way to install and configure the Flutter development environment on Windows. With just one click, it handles everything from downloading the SDKs to configuring environment variables, so you can start coding immediately.
 
-> [!IMPORTANT]
-> **Community Tool**: This installer is an independent community project and is **not** directly affiliated with, sponsored by, or endorsed by Google LLC or the official Flutter team. It is a tool created by the community, for the community.
+Say goodbye to manual PATH configurations and "Flutter Doctor" headaches.
+
+---
+
+## 📥 Download
+
+**[Download Latest Flutter Setup (v1.1.2) - ZIP](Release/fluttersetup.zip)**
+
+*Simply download, extract, run `fluttersetup.exe` as Administrator, and let the tool do the rest!*
 
 ---
 
 ## ✨ Features
 
-- **🎯 Official Branding**: Integrated official Flutter logo lockup and blue branding palette.
-- **🎨 Modern UI/UX**: High-fidelity, clean interface inspired by modern React marketing sites.
-- **🏗️ Single-File Executable**: Fully portable, self-contained `win-x64` executable.
-- **🛡️ Fortified Metadata**: Embedded assembly information (Company, Copyright, Trademark) to reduce SmartScreen warnings.
-- **💰 Integrated Sponsor System**: Built-in `WebView2` ad unit required to unlock the installation button.
-- **⚙️ Core Logic**: Automated download and extraction of Flutter and Android SDK command-line tools.
-- **🚀 Rounded Design**: Premium highly-rounded button styles across all interaction states.
+- **Automated Dependency Installation**: Automatically downloads and installs:
+    - **Flutter SDK** (Stable Channel)
+    - **Microsoft OpenJDK 17** (Required for Android development)
+    - **Android Command-line Tools** (latest)
+- **Smart Configuration**:
+    - Automatically sets `JAVA_HOME`, `ANDROID_HOME`, and updates your System `PATH`.
+    - No restart required for variables to take effect in the installation session.
+- **License Management**: Automatically accepts all Android SDK licenses (no more `flutter doctor --android-licenses` errors!).
+- **System Cleanup**: Intelligently manages temporary files to keep your system clean.
+- **Self-Contained**: No external dependencies required to run the installer itself.
+
+## 🚀 How to Use
+
+1.  **Download** the `fluttersetup.zip` from the link above.
+2.  **Extract** the zip file to a folder of your choice.
+3.  **Run** the `fluttersetup.exe` (accept Administrator privileges if prompted).
+3.  **Wait** for the installation to complete. The tool will:
+    - Download necessary files.
+    - Extract and install them to `C:\flutter` and `C:\android-sdk`.
+    - Configure your system.
+4.  **Open your terminal** (PowerShell or CMD) and type `flutter doctor` to verify!
+
+## ☕ Support the Project
+
+If this tool saved you time, consider supporting future development!
+
+*   **Bitcoin (BTC)**: `1K71QoGs7mN5TEof32dGzmsVjJF97oVr7G`
+*   **Buy Me a Coffee**: [https://buymeacoffee.com/muriloramosoficial](https://buymeacoffee.com/muriloramosoficial)
 
 ---
 
-## 🛠️ Tech Stack
+## 🔍 SEO & Keywords
 
-- **Core**: .NET 8 (Windows Forms)
-- **Web UI**: Microsoft Edge WebView2 (for sponsor ads)
-- **Packaging**: Self-contained Single-File Publish
-- **Graphics**: GDI+ with custom `Region` rounding for UI components
+*Flutter Installer Windows, Automated Flutter Setup, Install Flutter on Windows, Android SDK Installer, Fix Flutter Doctor, Android Licenses Error, OpenJDK 17 Installer, Flutter Environment Variables, Easy Flutter Install.*
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-- [Windows 10/11](https://www.microsoft.com/windows)
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
-- [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) (Included in Windows 11)
-
-### 📦 How to Build
-
-We provide a consolidated build system for one-click distribution.
-
-1. Clone the repository:
-   ```powershell
-   git clone https://github.com/muriloramosoficial/fluttersetup.git
-   cd fluttersetup
-   ```
-
-2. Run the build script:
-   ```powershell
-   ./build.ps1
-   ```
-
-3. Find your installer in the **`Publish`** folder:
-   `./Publish/fluttersetup.exe`
-
----
-
-## 🧩 Build Script Details (`build.ps1`)
-
-The automated build process performs:
-1. **Dynamic Icon Generation**: Converts official logo PNGs into professional Windows ICO files.
-2. **Workspace Cleanup**: Removes old build artifacts and caches.
-3. **Optimized Compilation**: Triggers `dotnet publish` with native library injection and single-file bundling.
-
----
-
-## 💖 Support the Project
-
-If this tool has helped you save time and set up your Flutter environment faster, consider supporting its continued development! Your donations help maintain the servers and keep the project independent.
-
-- **Bitcoin (BTC)**: `1K71QoGs7mN5TEof32dGzmsVjJF97oVr7G`
-- **Buy Me a Coffee**: [buymeacoffee.com/muriloramosoficial](https://buymeacoffee.com/muriloramosoficial)
-
----
-
-## 📝 License
-
-Copyright © 2024 FlutterSetup Community. All rights reserved.
-Flutter is a trademark of Google LLC.
-
----
-
-<p align="center">
-  Developed with ❤️ for the Flutter Community
-</p>
+Made with ❤️ by [Murilo Ramos](https://github.com/muriloramosoficial).
