@@ -12,18 +12,19 @@
     <ApplicationIcon>flutter_icon.ico</ApplicationIcon>
     
     <!-- Metadata for Reputation -->
-    <Title>Flutter Setup</Title>
-    <Company>FlutterSetup Community</Company>
-    <Authors>MuriloRP</Authors>
+    <Title>Flutter Setup - Community Edition</Title>
+    <Company>FlutterSetup Community Org</Company>
+    <Authors>Murilo Ramos</Authors>
     <Product>Flutter Setup</Product>
-    <Description>Clean and fast Flutter SDK Installer for official distribution.</Description>
+    <Description>Clean and fast Flutter SDK Installer with official branding.</Description>
     <Copyright>Copyright © 2024 FlutterSetup Community. All rights reserved.</Copyright>
     <Trademark>Flutter is a trademark of Google LLC.</Trademark>
     <NeutralLanguage>en-US</NeutralLanguage>
-    <FileVersion>1.0.0.1</FileVersion>
-    <AssemblyVersion>1.0.0.1</AssemblyVersion>
-    <Version>1.0.1</Version>
-    <PackageId>com.murilo.fluttersetup</PackageId>
+    <FileVersion>1.0.1.2</FileVersion>
+    <AssemblyVersion>1.0.1.2</AssemblyVersion>
+    <Version>1.0.5</Version>
+    <PackageId>com.muriloramos.fluttersetup</PackageId>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
 
   </PropertyGroup>
 
