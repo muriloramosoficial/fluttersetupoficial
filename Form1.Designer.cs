@@ -99,11 +99,11 @@
             // 
             // lblDisclaimer
             // 
-            this.lblDisclaimer.Font = new System.Drawing.Font("Segoe UI", 7F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.lblDisclaimer.Font = new System.Drawing.Font("Segoe UI", 6.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.lblDisclaimer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.lblDisclaimer.Location = new System.Drawing.Point(40, 10);
+            this.lblDisclaimer.Location = new System.Drawing.Point(40, 130);
             this.lblDisclaimer.Name = "lblDisclaimer";
-            this.lblDisclaimer.Size = new System.Drawing.Size(500, 35);
+            this.lblDisclaimer.Size = new System.Drawing.Size(500, 15);
             this.lblDisclaimer.TabIndex = 7;
             this.lblDisclaimer.Text = "This installer is an independent community tool and is not directly affiliated wi" +
     "th the official Flutter company (Google LLC).";
