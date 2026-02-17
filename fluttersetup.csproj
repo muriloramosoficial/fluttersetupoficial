@@ -10,21 +10,22 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>flutter_icon.ico</ApplicationIcon>
-    
-    <!-- Metadata for Reputation -->
-    <Title>Flutter Setup - Community Edition</Title>
-    <Company>FlutterSetup Community Org</Company>
-    <Authors>Murilo Ramos</Authors>
-    <Product>Flutter Setup</Product>
-    <Description>Clean and fast Flutter SDK Installer with official branding.</Description>
-    <Copyright>Copyright © 2024 FlutterSetup Community. All rights reserved.</Copyright>
-    <Trademark>Flutter is a trademark of Google LLC.</Trademark>
-    <NeutralLanguage>en-US</NeutralLanguage>
-    <FileVersion>1.0.1.2</FileVersion>
-    <AssemblyVersion>1.0.1.2</AssemblyVersion>
-    <Version>1.0.5</Version>
-    <PackageId>com.muriloramos.fluttersetup</PackageId>
-    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+        <!-- Metadata for Reputation -->
+      <AssemblyTitle>Flutter Setup - Community Edition</AssemblyTitle>
+      <Description>Clean and fast Flutter SDK Installer with official branding.</Description>
+      <Company>FlutterSetup Community Org</Company>
+      <Product>Flutter Setup</Product>
+      <Copyright>Copyright © 2024 FlutterSetup Community. All rights reserved.</Copyright>
+      <Trademark>Flutter is a trademark of Google LLC.</Trademark>
+      <AssemblyVersion>1.1.0.0</AssemblyVersion>
+      <FileVersion>1.1.0.0</FileVersion>
+      <Version>1.1.0</Version>
+      <NeutralLanguage>en-US</NeutralLanguage>
+      <Authors>Murilo Ramos</Authors>
+      <Title>Flutter Setup</Title>
+      <PackageId>com.muriloramos.fluttersetup</PackageId>
+      <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+      <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
 
   </PropertyGroup>
 
