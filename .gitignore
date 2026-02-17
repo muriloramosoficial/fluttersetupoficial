@@ -1,16 +1,8 @@
-# .gitignore for .NET
-[Bb]in/
-[Oo]bj/
-[Pp]ublish/
-*.user
-*.userosscache
-*.sln.docstates
+# Ignore everything
+*
 
-# Visual Studio Code
-.vscode/
-
-# Build scripts generated objects
-flutter_icon.ico
-build_log*.txt
-publish_test_log.txt
-flutter_logo_official.png
+# Allow specific files
+!.gitignore
+!README.md
+!Release/
+!Release/fluttersetup.zip
