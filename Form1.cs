@@ -68,17 +68,21 @@ namespace fluttersetup
                     }
                 };
 
-                // Example Ad Content with clean light style
+                // Real Ad Content (A-Ads)
                 string adContent = $@"
                     <html>
-                    <body style='background-color: #f5f7f9; color: #0175C2; font-family: sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; cursor: pointer;' onclick='window.chrome.webview.postMessage(""ad_clicked"")'>
-                        <h2 style='text-align: center; color: #02569B;'>Sponsors</h2>
-                        <div style='border: 1px solid #0175C2; padding: 20px; text-align: center; border-radius: 12px; background: white; box-shadow: 0 4px 6px rgba(0,0,0,0.05);'>
-                            <p style='color: #444;'>Click here to unlock the installer</p>
-                            <a href='https://evadav.com' style='color: white; background: #0175C2; padding: 8px 16px; text-decoration: none; border-radius: 6px; display: inline-block; font-weight: bold;' onclick='event.stopPropagation(); window.chrome.webview.postMessage(""ad_clicked"")'>Visit EvaDav</a>
+                    <body style='background-color: #f5f7f9; margin: 0; display: flex; align-items: center; justify-content: center; height: 100vh; cursor: pointer;' onclick='window.chrome.webview.postMessage(""ad_clicked"")'>
+                        <div id='frame' style='width: 300px; margin: auto; z-index: 99998; height: auto'>
+                            <iframe data-aa='2427753' src='https://ad.a-ads.com/2427753/?size=300x600'
+                                    style='border:0; padding:0; width:300px; height:600px; overflow:hidden; display: block; margin: auto'></iframe>
                         </div>
-                        <p style='font-size: 11px; margin-top: 25px; color: #888;'>Flutter Setup</p>
                     </body>
+                    <script>
+                        // Fallback: If they click anywhere in the body, trigger the unlock
+                        document.body.onclick = function() {{
+                            window.chrome.webview.postMessage(""ad_clicked"");
+                        }};
+                    </script>
                     </html>";
                 
                 webViewAds.NavigateToString(adContent);
